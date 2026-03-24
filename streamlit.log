@@ -1,0 +1,31 @@
+nohup: ignoring input
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8002
+  Network URL: http://10.48.238.180:8002
+  External URL: http://131.228.48.84:8002
+
+2026-03-06 16:45:40.097 An update to the [server] config option section was detected. To have these changes be reflected, please restart streamlit.
+2026-03-06 16:45:40.145 200 GET /static/media/MaterialSymbols-Rounded.C7IFxh57.woff2 (10.137.249.92) 3.95ms
+2026-03-07 23:31:11.068 101 GET /_stcore/stream (10.138.65.245) 1.22ms
+2026-03-09 09:39:58.456 101 GET /_stcore/stream (10.137.249.92) 1.29ms
+2026-03-11 11:52:13.519 200 GET / (10.137.249.92) 1.39ms
+2026-03-11 11:52:13.748 200 GET /_stcore/health (10.137.249.92) 1.01ms
+2026-03-11 11:52:13.749 200 GET /_stcore/host-config (10.137.249.92) 0.75ms
+2026-03-11 11:52:13.814 101 GET /_stcore/stream (10.137.249.92) 1.18ms
+2026-03-12 09:11:12.035 101 GET /_stcore/stream (10.137.249.92) 1.25ms
+2026-03-13 12:35:23.736 101 GET /_stcore/stream (10.137.249.92) 1.22ms
+2026-03-16 09:45:51.391 200 GET /favicon.png (10.137.249.92) 1.03ms
+2026-03-16 09:46:11.908 101 GET /_stcore/stream (10.137.249.92) 1.13ms
+2026-03-17 13:55:52.656 101 GET /_stcore/stream (10.137.249.92) 1.23ms
+2026-03-17 14:41:04.577 101 GET /_stcore/stream (10.137.249.92) 1.20ms
+2026-03-17 14:57:25.270 101 GET /_stcore/stream (10.137.249.92) 1.20ms
+2026-03-17 16:32:13.026 101 GET /_stcore/stream (10.137.249.92) 1.20ms
+2026-03-18 10:24:45.160 101 GET /_stcore/stream (10.137.249.92) 1.20ms
+2026-03-19 08:52:29.606 101 GET /_stcore/stream (10.138.65.244) 1.13ms
+2026-03-20 12:41:42.948 101 GET /_stcore/stream (10.137.248.230) 1.14ms
+2026-03-23 09:32:59.754 101 GET /_stcore/stream (10.137.248.230) 1.19ms
